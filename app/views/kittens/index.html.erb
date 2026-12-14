@@ -1,2 +1,9 @@
-<h1>Kittens#index</h1>
-<p>Find me in app/views/kittens/index.html.erb</p>
+<h2>Kittens</h2>
+
+<ul>
+  <% @kittens.each do |kitten| %>
+    <li>
+      <%= link_to kitten.to_s, kitten_path(kitten) %>
+    </li>
+  <% end %>
+</ul>

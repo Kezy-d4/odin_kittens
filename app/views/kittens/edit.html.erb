@@ -1,2 +1,5 @@
-<h1>Kittens#edit</h1>
-<p>Find me in app/views/kittens/edit.html.erb</p>
+<h2>
+  <%= "Edit #{@kitten.to_s}" %>
+</h2>
+
+<%= render partial: "partials/kitten_form", locals: { kitten: @kitten } %>

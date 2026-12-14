@@ -1,2 +1,31 @@
-<h1>Kittens#show</h1>
-<p>Find me in app/views/kittens/show.html.erb</p>
+<h2>
+  <%= @kitten.to_s %>
+</h2>
+
+<h3>Manage</h3>
+<ul>
+  <li>
+    <%= link_to "Edit Kitten", edit_kitten_path(@kitten) %>
+  </li>
+  
+  <li>
+    <%=
+      link_to(
+        "Delete Kitten",
+        kitten_path(@kitten),
+        data: { turbo_method: :delete, turbo_confirm: "Are you sure you wish to delete this kitten?" }
+      )
+    %>    
+  </li>
+</ul>
+
+<h3>Attributes</h3>
+<ul>
+  <li>
+    <%= "Cuteness: #{@kitten.cuteness}" %>
+  </li>
+
+  <li>
+    <%= "Softness: #{@kitten.softness}" %>
+  </li>
+</ul>

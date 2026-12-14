@@ -1,0 +1,7 @@
+<%= simple_form_for kitten do |form| %>
+  <%= form.input :name %>
+  <%= form.input :age, input_html: { min: 0 } %>
+  <%= form.input :cuteness, input_html: { min: 1, max: 10 } %>
+  <%= form.input :softness, input_html: { min: 1, max: 10 } %>
+  <%= form.button :submit %>
+<% end %>

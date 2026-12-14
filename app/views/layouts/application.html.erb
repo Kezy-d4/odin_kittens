@@ -24,6 +24,15 @@
   </head>
 
   <body>
-    <%= yield %>
+    <header>
+      <h1>
+        <%= link_to "Kittens API", root_path %>
+      </h1>
+      <%= link_to "New Kitten", new_kitten_path %>
+    </header>
+
+    <main>
+      <%= yield %>
+    </main>
   </body>
 </html>

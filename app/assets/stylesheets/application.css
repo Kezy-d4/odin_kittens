@@ -8,3 +8,27 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+
+header {
+  border-bottom: 1px solid black;
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+div.input {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  width: 175px;
+}
+
+input.btn {
+  max-width: max-content;
+}
