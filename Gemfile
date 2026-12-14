@@ -66,3 +66,5 @@ group :test do
 end
 
 gem "simple_form", "~> 5.4"
+
+gem "httparty", "~> 0.25.1"
