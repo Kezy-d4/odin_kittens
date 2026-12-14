@@ -1,24 +1,3 @@
 # README
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
-
-Things you may want to cover:
-
-* Ruby version
-
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+RESTful kitten manager featuring a standard HTML-producing backend plus a basic JSON API. Developed for The Odin Project curriculum. See the [project assignment](https://www.theodinproject.com/lessons/ruby-on-rails-kittens-api). The JSON API supports the index and show actions of the Kitten resource. API calls can be made by using [HTTParty](https://github.com/jnunemaker/httparty) from a Rails console.
